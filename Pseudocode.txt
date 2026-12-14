@@ -1,0 +1,44 @@
+ANITA RASHIDIAN
+CSC 320
+ASSIGNMENT 4: FLOATING POINT LOOP PSEUDOCODE
+
+
+
+START
+	SET NUM_VALUES TO 5
+	SET MAX_ATTEMPTS TO 10
+	SET INTEREST_RATE TO 0.2
+	SET count TO 0
+	SET attempts TO 0
+	SET total TO 0
+	
+	PRINT "Enter 5 floating-point values."
+	
+	WHILE count < NUM_VALUES AND attempts < MAX_ATTEMPTS
+		ADD 1 to attempts
+		PRINT "Enter value" + (count + 1) + ": "
+		
+		IF the input is a number THEN
+			READ value
+			ADD value TO total
+			IF count = 0 OR value > maximum THEN
+				SET maximum TO value
+			END IF
+			IF count = 0 OR value > < minumum THEN
+				SET minimum TO value
+			END IF
+			ADD 1 TO count
+		ELSE
+			PRINT "Invalid input. Please enter a number."
+			SKIP the bad input
+		END IF
+	END WHILE
+	
+	IF count = NUM_VALUES THEN
+		SET average TO total / NUM_VALUES
+		SET interest TO total * INTEREST_RATE
+		PRINT total, average, maximum, minimum, interest
+	ELSE
+		PRINT "Too many invalid entries. Program ended."
+	END IF
+END
