@@ -24,7 +24,7 @@ START
 			IF count = 0 OR value > maximum THEN
 				SET maximum TO value
 			END IF
-			IF count = 0 OR value > < minumum THEN
+			IF count = 0 OR value < minumum THEN
 				SET minimum TO value
 			END IF
 			ADD 1 TO count
